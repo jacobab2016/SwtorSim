@@ -15,7 +15,7 @@
                 "ability_cooldown": {
                     "name": "Backstab",
                     "value": 0,
-                    "comparison": "eq"
+                    "comparison": "lte"
                 }
             }
         }
